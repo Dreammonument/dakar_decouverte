@@ -28,6 +28,53 @@
     <h1 class="text-3xl font-bold md:text-4xl">Proposer un lieu</h1>
     <p class="mt-2 text-stone-400">Vous connaissez une adresse à faire découvrir ? Remplissez le formulaire. Les champs marqués d'un astérisque (*) sont obligatoires.</p>
 
+    <!-- Formulaire -->
+    <form class="mt-8 rounded-xl border border-white/10 bg-white/5 p-6">
+      <div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+
+        <div class="flex flex-col gap-2">
+          <label for="nom" class="text-sm font-medium text-stone-200">Nom du lieu *</label>
+          <input type="text" id="nom" name="nom" required placeholder="Ex. : Île de Gorée"
+            class="w-full rounded-lg border border-white/20 bg-black px-3 py-2 text-white placeholder-stone-500 transition hover:border-white/40 focus:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400">
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <label for="categorie" class="text-sm font-medium text-stone-200">Catégorie *</label>
+          <select id="categorie" name="categorie" required
+            class="w-full rounded-lg border border-white/20 bg-black px-3 py-2 text-white transition hover:border-white/40 focus:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400">
+            <option value="" class="bg-black">Choisir une catégorie</option>
+            <option value="culture" class="bg-black">Culture</option>
+            <option value="nature" class="bg-black">Nature</option>
+            <option value="loisirs" class="bg-black">Loisirs</option>
+            <option value="restauration" class="bg-black">Restauration</option>
+          </select>
+        </div>
+
+        <div class="flex flex-col gap-2 sm:col-span-2">
+          <label for="adresse" class="text-sm font-medium text-stone-200">Adresse ou zone *</label>
+          <input type="text" id="adresse" name="adresse" required placeholder="Ex. : Ngor, Dakar"
+            class="w-full rounded-lg border border-white/20 bg-black px-3 py-2 text-white placeholder-stone-500 transition hover:border-white/40 focus:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400">
+        </div>
+
+        <div class="flex flex-col gap-2 sm:col-span-2">
+          <label for="description" class="text-sm font-medium text-stone-200">Description *</label>
+          <textarea id="description" name="description" rows="5" required placeholder="Décrivez le lieu en quelques phrases"
+            class="w-full rounded-lg border border-white/20 bg-black px-3 py-2 text-white placeholder-stone-500 transition hover:border-white/40 focus:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400"></textarea>
+        </div>
+
+        <div class="flex flex-col gap-2 sm:col-span-2">
+          <label for="image" class="text-sm font-medium text-stone-200">Adresse de l'image <span class="font-normal text-stone-500">(facultatif)</span></label>
+          <input type="url" id="image" name="image" placeholder="https://exemple.com/image.jpg"
+            class="w-full rounded-lg border border-white/20 bg-black px-3 py-2 text-white placeholder-stone-500 transition hover:border-white/40 focus:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400">
+        </div>
+
+        <div class="flex flex-col gap-2 sm:col-span-2">
+          <label for="horaires" class="text-sm font-medium text-stone-200">Horaires ou indication *</label>
+          <input type="text" id="horaires" name="horaires" required placeholder="Ex. : Tous les jours de 9h à 18h"
+            class="w-full rounded-lg border border-white/20 bg-black px-3 py-2 text-white placeholder-stone-500 transition hover:border-white/40 focus:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400">
+        </div>
+
+      </div>
 
 
 </body>
